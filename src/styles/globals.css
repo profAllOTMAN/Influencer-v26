@@ -1,0 +1,213 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --background: #f5f5f5;
+  --foreground: rgba(0, 0, 0, 0.88);
+  --card: #ffffff;
+  --card-foreground: rgba(0, 0, 0, 0.88);
+  --popover: #ffffff;
+  --popover-foreground: rgba(0, 0, 0, 0.88);
+  --primary: #1677ff;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: rgba(0, 0, 0, 0.88);
+  --muted: #fafafa;
+  --muted-foreground: rgba(0, 0, 0, 0.45);
+  --accent: #e6f4ff;
+  --accent-foreground: #1677ff;
+  --destructive: #ff4d4f;
+  --destructive-foreground: #ffffff;
+  --border: #d9d9d9;
+  --input: transparent;
+  --input-background: #ffffff;
+  --switch-background: #bfbfbf;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #1677ff;
+  --chart-1: #1677ff;
+  --chart-2: #52c41a;
+  --chart-3: #faad14;
+  --chart-4: #ff4d4f;
+  --chart-5: #722ed1;
+  --radius: 8px;
+  --sidebar: #ffffff;
+  --sidebar-foreground: rgba(0, 0, 0, 0.88);
+  --sidebar-primary: #1677ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6f4ff;
+  --sidebar-accent-foreground: #1677ff;
+  --sidebar-border: #f0f0f0;
+  --sidebar-ring: #1677ff;
+}
+
+.dark {
+  --background: #141414;
+  --foreground: rgba(255, 255, 255, 0.85);
+  --card: #1f1f1f;
+  --card-foreground: rgba(255, 255, 255, 0.85);
+  --popover: #1f1f1f;
+  --popover-foreground: rgba(255, 255, 255, 0.85);
+  --primary: #1677ff;
+  --primary-foreground: #ffffff;
+  --secondary: #2a2a2a;
+  --secondary-foreground: rgba(255, 255, 255, 0.85);
+  --muted: #2a2a2a;
+  --muted-foreground: rgba(255, 255, 255, 0.45);
+  --accent: #111d2c;
+  --accent-foreground: #1677ff;
+  --destructive: #a61d24;
+  --destructive-foreground: rgba(255, 255, 255, 0.85);
+  --border: #424242;
+  --input: #2a2a2a;
+  --ring: #1677ff;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: #1677ff;
+  --chart-2: #49aa19;
+  --chart-3: #d89614;
+  --chart-4: #d32029;
+  --chart-5: #642ab5;
+  --sidebar: #1f1f1f;
+  --sidebar-foreground: rgba(255, 255, 255, 0.85);
+  --sidebar-primary: #1677ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #111d2c;
+  --sidebar-accent-foreground: #1677ff;
+  --sidebar-border: #424242;
+  --sidebar-ring: #1677ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Ant Design inspired tokens */
+  --color-ant-blue: #1677ff;
+  --color-ant-blue-light: #e6f4ff;
+  --color-ant-blue-border: #91caff;
+  --color-ant-green: #52c41a;
+  --color-ant-green-light: #f6ffed;
+  --color-ant-red: #ff4d4f;
+  --color-ant-red-light: #fff2f0;
+  --color-ant-orange: #fa8c16;
+  --color-ant-orange-light: #fff7e6;
+  --color-ant-purple: #722ed1;
+  --color-ant-purple-light: #f9f0ff;
+  --color-ant-cyan: #13c2c2;
+  --color-ant-text: rgba(0, 0, 0, 0.88);
+  --color-ant-text-secondary: rgba(0, 0, 0, 0.65);
+  --color-ant-text-tertiary: rgba(0, 0, 0, 0.45);
+  --color-ant-text-quaternary: rgba(0, 0, 0, 0.25);
+  --color-ant-border: #d9d9d9;
+  --color-ant-border-secondary: #f0f0f0;
+  --color-ant-fill: rgba(0, 0, 0, 0.15);
+  --color-ant-fill-secondary: rgba(0, 0, 0, 0.06);
+  --color-ant-fill-tertiary: rgba(0, 0, 0, 0.04);
+  --color-ant-bg-container: #ffffff;
+  --color-ant-bg-elevated: #ffffff;
+  --color-ant-bg-layout: #f5f5f5;
+  --color-ant-bg-spotlight: rgba(0, 0, 0, 0.85);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
